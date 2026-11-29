@@ -1,0 +1,14 @@
+{
+  "version": "1.0.2",
+  "channel": "stable",
+  "min_version": "",
+  "force": false,
+  "release_date": "2026-11-29",
+  "changelog": [
+    "Write prescription: type a patient name to see matching patients in a dropdown; if the patient is new, pick '+ Add patient' to open the add-patient form right there",
+    "New appointment calendar: dark theme, green month arrows, blue weekday chips, weekends in red, selected day highlighted, and a green-bordered date field that opens the calendar"
+  ],
+  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.2/MediGo.exe",
+  "size": 195137538,
+  "sha256": "3e9e91f19b65f0917f55b3989217d728d335ccfacbca41d5076343e1e014b2af"
+}
