@@ -1,13 +1,13 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "channel": "stable",
   "min_version": "",
   "force": false,
   "release_date": "2026-11-29",
   "changelog": [
-    "My Queue expanded card redesigned: aligned Visit and Patient Snapshot panels, a single waiting indicator instead of three, and a clean action bar"
+    "My Queue page polish: lighter page background, softer section count pill, refined rhythm"
   ],
-  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.6/MediGo.exe",
-  "size": 195138927,
-  "sha256": "159a58cb8c1e815f1a61c8cb618e1a30a4aff7026dd7680043424085d9796807"
+  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.7/MediGo.exe",
+  "size": 195138964,
+  "sha256": "8bbc6d3e0607053911bc95117fdcdcb3c2223082dc681b7fecbcd70260e1dbc6"
 }
