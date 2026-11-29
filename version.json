@@ -1,13 +1,13 @@
 {
-  "version": "1.0.19",
+  "version": "1.0.20",
   "channel": "stable",
   "min_version": "",
   "force": false,
   "release_date": "2026-11-29",
   "changelog": [
-    "Customer returns: beauty pass \u2014 larger title, hint and refund value, table row hover"
+    "Customer returns: refresh stock view after a successful return+refund"
   ],
-  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.19/MediGo.exe",
-  "size": 195181906,
-  "sha256": "6b16371432398bc8d3deae3cfa4e1953f1d355eeed3b14255943690cfc490e62"
+  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.20/MediGo.exe",
+  "size": 195182043,
+  "sha256": "fd03f248087eb5ffdc33c78a0505052fd5154420f9d2726beffe82702a1073f9"
 }
