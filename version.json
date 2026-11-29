@@ -1,13 +1,13 @@
 {
-  "version": "1.0.12",
+  "version": "1.0.13",
   "channel": "stable",
   "min_version": "",
   "force": false,
   "release_date": "2026-11-29",
   "changelog": [
-    "Returns dropdowns: fixed text truncation, sized combos with hover styling"
+    "Returns table: bulletproof combo sizing, no more clipped dropdown text or arrow"
   ],
-  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.12/MediGo.exe",
-  "size": 195181155,
-  "sha256": "ebe7e5bc418f95a2f0226b1fe2d1242396227fbdc80cd379db856a167d29a909"
+  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.13/MediGo.exe",
+  "size": 195181537,
+  "sha256": "880764ae078713f6d0d95d8f8dd4b000669b6d3988da5a5a603e35ccaff10754"
 }
