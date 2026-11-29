@@ -1,14 +1,14 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "channel": "stable",
   "min_version": "",
   "force": false,
   "release_date": "2026-11-29",
   "changelog": [
-    "Licence: if the saved activation key is not genuine, the banner now says so instead of only showing a free-trial countdown",
-    "Setup docs now point to the signing key that matches the shipped app"
+    "My Queue cards now show the appointment date (Today, Yesterday, or the date) next to the time, so a patient checked in for an earlier booking is easy to spot",
+    "The queue footer counts the patients actually in the clinic instead of only today's bookings"
   ],
-  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.4/MediGo.exe",
-  "size": 195138539,
-  "sha256": "5c9ac5a59398bda5af55998427c35268cf98dc8ee5a6562e73619815fe7b2c56"
+  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.5/MediGo.exe",
+  "size": 195138892,
+  "sha256": "b0e0d94bcad578a24640df3d34bc2d46fd8cd3271b3037609789b1654d4d1c8c"
 }
