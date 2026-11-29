@@ -1,13 +1,13 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "channel": "stable",
   "min_version": "",
   "force": false,
   "release_date": "2026-11-29",
   "changelog": [
-    "My Queue page polish: lighter page background, softer section count pill, refined rhythm"
+    "Authorise && Send now only authorises and shows a custom toast; it no longer forwards to the pharmacy"
   ],
-  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.7/MediGo.exe",
-  "size": 195138964,
-  "sha256": "8bbc6d3e0607053911bc95117fdcdcb3c2223082dc681b7fecbcd70260e1dbc6"
+  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.8/MediGo.exe",
+  "size": 195142492,
+  "sha256": "56a9cb180d2a866716f9a4bd64322dd47976d33ab3303e1bcd1bc6d63a656b58"
 }
