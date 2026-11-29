@@ -1,15 +1,15 @@
 {
-  "version": "1.0.10",
+  "version": "1.0.11",
   "channel": "stable",
   "min_version": "",
   "force": false,
   "release_date": "2026-11-29",
   "changelog": [
-    "Supplier record-payment: amount given vs pending per supplier",
-    "Onefile build fixed so new features ship in MediGo.exe",
-    "Returns, credit notes, supplier ledger, stock/billing refinements"
+    "Supplier payment balance per CR006/F071: purchase \u2212 returns \u2212 payments, with advance credit",
+    "Customer return page redesign with hover effects and refund method chips",
+    "Record payment + payment history dialogs with pending/advance"
   ],
-  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.10/MediGo.exe",
-  "size": 195178260,
-  "sha256": "60aacecfcb8bd0ce0b26a885cc518f6f863468be837ba03a801493187879bb78"
+  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.11/MediGo.exe",
+  "size": 195180696,
+  "sha256": "cd3ed4c2bfdf3f9e1f955cf97b5ea53875584a10ebf6c31dd8efb939086c7d24"
 }
