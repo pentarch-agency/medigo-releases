@@ -1,13 +1,15 @@
 {
-  "version": "1.0.9",
+  "version": "1.0.10",
   "channel": "stable",
   "min_version": "",
   "force": false,
   "release_date": "2026-11-29",
   "changelog": [
-    "Pharmacy dashboard refreshes instantly when a bill is saved and the Rx marked dispensed"
+    "Supplier record-payment: give vs pending per supplier",
+    "Returns flow, credit notes, and supplier payment ledger",
+    "Stock, billing and invoice refinements"
   ],
-  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.9/MediGo.exe",
+  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.10/MediGo.exe",
   "size": 195143035,
   "sha256": "0b17ba64fc07ea2985f088eb18261c1ac955fb559e9e804f37180f3d33172c47"
 }
