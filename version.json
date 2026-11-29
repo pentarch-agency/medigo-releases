@@ -1,13 +1,13 @@
 {
-  "version": "1.0.16",
+  "version": "1.0.17",
   "channel": "stable",
   "min_version": "",
   "force": false,
   "release_date": "2026-11-29",
   "changelog": [
-    "Customer returns: fields box removed only, big boxes restored, proper gaps, compact fields"
+    "Customer returns: bill-number field now opens bill on Enter; fields box removed only, proper gaps"
   ],
-  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.16/MediGo.exe",
-  "size": 195181752,
-  "sha256": "ac174707e5102daa389c10c61d1ecdb7c671d0f3ec84b7c12e9b03b5e1b3063f"
+  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.17/MediGo.exe",
+  "size": 195181822,
+  "sha256": "97eafe10f68ee3edd2cf637b7d4819100301e1ad10db879a47e3d996a7f85b33"
 }
