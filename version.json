@@ -1,13 +1,13 @@
 {
-  "version": "1.0.20",
+  "version": "1.0.21",
   "channel": "stable",
   "min_version": "",
   "force": false,
-  "release_date": "2026-11-29",
+  "release_date": "2026-11-30",
   "changelog": [
-    "Customer returns: refresh stock view after a successful return+refund"
+    "Supplier totals: add Total Purchase column, money stat cards (Outstanding Payables, Paid Out), balance list exposes purchase value"
   ],
-  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.20/MediGo.exe",
-  "size": 195182043,
-  "sha256": "fd03f248087eb5ffdc33c78a0505052fd5154420f9d2726beffe82702a1073f9"
+  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.21/MediGo.exe",
+  "size": 195182475,
+  "sha256": "8e7f5b6b140ba629182bc2fe5fce8e8a70d2a1f21b75b61c066ff2630ad3f132"
 }
