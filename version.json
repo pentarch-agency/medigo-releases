@@ -1,13 +1,13 @@
 {
-  "version": "1.0.22",
+  "version": "1.0.23",
   "channel": "stable",
   "min_version": "",
   "force": false,
   "release_date": "2026-11-30",
   "changelog": [
-    "Add Stock: live Total Purchase (qty x incl-GST price) + design polish on the form"
+    "Record payment: show Total Purchase from supplier and subtract amount given (purchase minus payments minus returns = pending/advance)"
   ],
-  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.22/MediGo.exe",
-  "size": 195183169,
-  "sha256": "4fb85a6a8c2215877966c540060acbdb7070e25203eb190bac1c609a4acf45d6"
+  "url": "https://github.com/pentarch-agency/medigo-releases/releases/download/v1.0.23/MediGo.exe",
+  "size": 195183482,
+  "sha256": "9c9c55e55910fa5d47b4a37c588ac5e87b040637ed2c83c32d9e5b5b9f3ae779"
 }
